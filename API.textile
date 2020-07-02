@@ -1,0 +1,34 @@
+All methods can accessed via the Playermanagement object instance:
+ Playermanagement.getInstance()
+
+The return value of all methods is boolean.
+
+Methods:
+
+For saving:
+
+savePlayerSync(Player p)
+
+savePlayerIgnoreDisableSync(Player p)
+
+savePlayerAsync(Player p)
+
+savePlayerIgnoreDisableAsync(Player p)
+
+disablePlayerSave(Player p)
+
+enablePlayerSave(Player p)
+
+For loading:
+
+loadPlayerSync(Player p)
+
+loadPlayerIgnoreDisableSync(Player p)
+
+loadPlayerAsync(Player p)
+
+loadPlayerIgnoreDisableAsync(Player p)
+
+disablePlayerLoad(Player p)
+
+enablePlayerLoad(Player p)
