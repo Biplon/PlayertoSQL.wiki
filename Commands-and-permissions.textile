@@ -19,13 +19,13 @@ Permission: pts.ptsenpllo
 Default: op
 
 
-Description: Load Player Async
-Usage: /ptsloadplayer <player>
+Description: Load Player inventory
+Usage: /ptsloadplayer <player> [sync]
 Permission: pts.ptsloadplayer
 Default: op
 
-Description: Save Player Async
-Usage: /ptssaveplayer<player>
+Description: Save Player inventory
+Usage: /ptssaveplayer <player> [sync]
 Permission: pts.ptssaveplayer
 Default: op
 
