@@ -1,35 +1,35 @@
 Description: Disable player inventory autosave and save on quit
 Usage: /ptsdiplsa <player>
-Permission: pts.ptsdiplsa 
+Permission: pts.ptsadmin
 Default: op
 
 Description: Enable player inventory autosave and save on quit
 Usage: /ptsenplsa <player>
-Permission: pts.ptsenplsa
+Permission: pts.ptsadmin
 Default: op
 
 Description: Disable player inventory load on join
 Usage: /ptsdipllo <player>
-Permission: pts.ptsdipllo
+Permission: pts.ptsadmin
 Default: op
 
 Description: Enable player inventory load on join
 Usage: /ptsenpllo <player>
-Permission: pts.ptsenpllo
+Permission: pts.ptsadmin
 Default: op
 
 
 Description: Load Player inventory
 Usage: /ptsloadplayer <player> [sync]
-Permission: pts.ptsloadplayer
+Permission: pts.ptsadmin
 Default: op
 
 Description: Save Player inventory
 Usage: /ptssaveplayer <player> [sync]
-Permission: pts.ptssaveplayer
+Permission: pts.ptsadmin
 Default: op
 
 Description: Clear Players Logfiles Async
 Usage: /ptsclear
-Permission: pts.ptsclear
+Permission: pts.ptsadmin
 Default: op
